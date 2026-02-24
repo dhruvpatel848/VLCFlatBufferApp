@@ -1,0 +1,9 @@
+namespace MediaApp;
+
+table VideoItem {
+  title: string;
+  url: string;
+  duration: long;
+}
+
+root_type VideoItem;
